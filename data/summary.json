@@ -1,20 +1,20 @@
 {
-  "updated": "2026-12-04",
-  "yields_date": "2026-12-03",
-  "y2": 4.86,
-  "y10": 5.08,
-  "y30": 5.42,
+  "updated": "2026-12-08",
+  "yields_date": "2026-12-07",
+  "y2": 4.79,
+  "y10": 5.01,
+  "y30": 5.37,
   "curve": 0.22,
-  "real": 2.95,
-  "be": 2.13,
-  "split_date": "2026-12-03",
-  "hy": 3.48,
-  "hy_date": "2026-12-03",
-  "gap": 0.63,
+  "real": 2.89,
+  "be": 2.12,
+  "split_date": "2026-12-07",
+  "hy": 3.55,
+  "hy_date": "2026-12-04",
+  "gap": 0.7,
   "fed": {
     "lo": 3.75,
     "hi": 4.0,
-    "date": "2026-12-03"
+    "date": "2026-12-04"
   },
   "mort": 7.21,
   "mort_date": "2026-12-03",
@@ -31,8 +31,8 @@
     },
     {
       "name": "High-yield credit spread",
-      "status": "warn",
-      "label": "Watch"
+      "status": "serious",
+      "label": "Stress"
     },
     {
       "name": "Auction demand",
