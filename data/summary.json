@@ -1,20 +1,20 @@
 {
-  "updated": "2026-12-12",
-  "yields_date": "2026-12-11",
-  "y2": 4.74,
-  "y10": 4.88,
-  "y30": 5.26,
+  "updated": "2026-12-15",
+  "yields_date": "2026-12-14",
+  "y2": 4.72,
+  "y10": 4.86,
+  "y30": 5.24,
   "curve": 0.14,
-  "real": 2.79,
-  "be": 2.09,
-  "split_date": "2026-12-11",
-  "hy": 3.76,
-  "hy_date": "2026-12-10",
-  "gap": 1.14,
+  "real": 2.78,
+  "be": 2.08,
+  "split_date": "2026-12-14",
+  "hy": 3.85,
+  "hy_date": "2026-12-14",
+  "gap": 1.16,
   "fed": {
     "lo": 4.0,
     "hi": 4.25,
-    "date": "2026-12-10"
+    "date": "2026-12-14"
   },
   "mort": 7.23,
   "mort_date": "2026-12-10",
@@ -22,7 +22,7 @@
     {
       "name": "What's driving the 10Y?",
       "status": "good",
-      "label": "Growth-led"
+      "label": "Easing"
     },
     {
       "name": "Curve shape (10Y − 2Y)",
