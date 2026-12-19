@@ -1,16 +1,16 @@
 {
   "updated": "2026-12-18",
-  "yields_date": "2026-12-17",
+  "yields_date": "2026-12-18",
   "y2": 4.81,
-  "y10": 4.99,
-  "y30": 5.38,
-  "curve": 0.18,
-  "real": 2.86,
-  "be": 2.13,
-  "split_date": "2026-12-17",
+  "y10": 4.98,
+  "y30": 5.37,
+  "curve": 0.17,
+  "real": 2.84,
+  "be": 2.14,
+  "split_date": "2026-12-18",
   "hy": 3.71,
   "hy_date": "2026-12-17",
-  "gap": 1.03,
+  "gap": 0.94,
   "fed": {
     "lo": 4.0,
     "hi": 4.25,
@@ -22,7 +22,7 @@
     {
       "name": "What's driving the 10Y?",
       "status": "good",
-      "label": "Easing"
+      "label": "Growth-led"
     },
     {
       "name": "Curve shape (10Y − 2Y)",
